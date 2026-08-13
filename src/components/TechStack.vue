@@ -15,14 +15,14 @@ const BASE_STACK = [
     tags: ['Python', 'Go', 'REST APIs', 'PostgreSQL', 'SQLite'],
   },
   {
+    category: 'AI & Machine Learning',
+    desc: 'Deep learning foundations, vector search, and local inference engines',
+    tags: ['RAG Pipelines', 'pgvector', 'sqlite-vec', 'ONNX Runtime'],
+  },
+  {
     category: 'Developer Tooling & DevOps',
     desc: 'Environment tooling, containerisation, and API testing workflows',
     tags: ['Docker', 'Git', 'Linux', 'Postman', 'Wails'],
-  },
-  {
-    category: 'AI & Workflow Engines',
-    desc: 'Local-first intelligence, vector search, and spaced-repetition schedulers',
-    tags: ['FSRS Spaced Repetition', 'RAG Pipelines', 'sqlite-vec', 'ONNX Runtime'],
   },
 ];
 
