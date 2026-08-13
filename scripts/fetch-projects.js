@@ -290,28 +290,44 @@ export async function fetchPortfolioData({
 
   const projects = fetchedProjects.filter(Boolean);
 
-  // Include unmatched local projects (e.g. local-only repos or repos without remote manifests)
+  const allRemoteRepoNames = new Set(repos.map((r) => r.name.toLowerCase()));
   const fetchedRepoNames = new Set(projects.map((p) => p.repoName.toLowerCase()));
+  const seenUrls = new Set(projects.map((p) => p.repositoryUrl?.toLowerCase()).filter(Boolean));
+  const seenTitles = new Set(projects.map((p) => p.title?.toLowerCase()).filter(Boolean));
+
   for (const [key, localManifest] of localProjects.entries()) {
-    if (!fetchedRepoNames.has(key)) {
-      const cleanManifest = { ...localManifest };
-      delete cleanManifest.repoName;
-      if (cleanManifest.media) {
-        cleanManifest.media = resolveMediaUrls(cleanManifest.media, username, localManifest.repoName, 'main');
-      }
-      projects.push({
-        ...cleanManifest,
-        repoName: localManifest.repoName,
-        repositoryUrl: `https://github.com/${username}/${localManifest.repoName}`,
-        stars: 0,
-        forks: 0,
-        license: null,
-        languages: {},
-        createdAt: new Date().toISOString(),
-        updatedAt: new Date().toISOString(),
-        pushedAt: new Date().toISOString(),
-      });
+    const localRepoName = (localManifest.repoName || key).toLowerCase();
+    const manifestUrl = `https://github.com/${username}/${localRepoName}`.toLowerCase();
+    const manifestTitle = localManifest.title?.toLowerCase();
+
+    if (
+      fetchedRepoNames.has(key)
+      || fetchedRepoNames.has(localRepoName)
+      || allRemoteRepoNames.has(key)
+      || allRemoteRepoNames.has(localRepoName)
+      || seenUrls.has(manifestUrl)
+      || (manifestTitle && seenTitles.has(manifestTitle))
+    ) {
+      continue;
     }
+
+    const cleanManifest = { ...localManifest };
+    delete cleanManifest.repoName;
+    if (cleanManifest.media) {
+      cleanManifest.media = resolveMediaUrls(cleanManifest.media, username, localManifest.repoName, 'main');
+    }
+    projects.push({
+      ...cleanManifest,
+      repoName: localManifest.repoName,
+      repositoryUrl: `https://github.com/${username}/${localManifest.repoName}`,
+      stars: 0,
+      forks: 0,
+      license: null,
+      languages: {},
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+      pushedAt: new Date().toISOString(),
+    });
   }
 
   const sorted = sortProjects(projects);

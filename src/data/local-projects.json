@@ -32,7 +32,7 @@
     ]
   },
   {
-    "repoName": "mind-palace",
+    "repoName": "mind-palace-study-tool",
     "title": "Mind Palace Study Tool",
     "summary": "AI-assisted study application utilizing retrieval-augmented generation (RAG) and local vector databases with Python, Streamlit, and MongoDB.",
     "category": "AI Applications & EdTech",

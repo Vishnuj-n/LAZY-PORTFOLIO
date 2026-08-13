@@ -75,9 +75,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T09:11:11.564Z",
-    "updatedAt": "2026-08-13T09:11:11.566Z",
-    "pushedAt": "2026-08-13T09:11:11.566Z"
+    "createdAt": "2026-08-13T14:51:55.846Z",
+    "updatedAt": "2026-08-13T14:51:55.848Z",
+    "pushedAt": "2026-08-13T14:51:55.848Z"
   },
   {
     "title": "Zero-Maintenance Portfolio System",
@@ -112,14 +112,14 @@
     "forks": 0,
     "license": null,
     "languages": {
-      "Vue": 74467,
+      "Vue": 74482,
       "JavaScript": 70510,
       "CSS": 15170,
       "HTML": 1025
     },
     "createdAt": "2026-08-02T17:37:31Z",
-    "updatedAt": "2026-08-13T09:08:05Z",
-    "pushedAt": "2026-08-13T09:06:29Z"
+    "updatedAt": "2026-08-13T09:13:29Z",
+    "pushedAt": "2026-08-13T09:12:25Z"
   },
   {
     "title": "Forge CLI",
@@ -150,41 +150,44 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T09:11:11.566Z",
-    "updatedAt": "2026-08-13T09:11:11.566Z",
-    "pushedAt": "2026-08-13T09:11:11.566Z"
+    "createdAt": "2026-08-13T14:51:55.848Z",
+    "updatedAt": "2026-08-13T14:51:55.848Z",
+    "pushedAt": "2026-08-13T14:51:55.848Z"
   },
   {
-    "title": "Mind Palace Study Tool",
-    "summary": "AI-assisted study application utilizing retrieval-augmented generation (RAG) and local vector databases with Python, Streamlit, and MongoDB.",
-    "category": "AI Applications & EdTech",
-    "date": "2026-02",
+    "title": "Mind Palace",
+    "summary": "AI-powered learning platform that transforms PDFs into interactive study notebooks with AI summaries, topic-aware flashcards, quizzes, study plans, mnemonics, and RAG-style Socratic tutoring.",
+    "category": "Educational Technology",
+    "date": "2025-12",
     "tier": 2,
-    "priority": 80,
+    "priority": 85,
     "techStack": [
       "Python",
       "Streamlit",
-      "ONNX Runtime",
       "MongoDB",
       "Groq",
+      "ONNX Runtime",
       "PyPDF2",
-      "RAG"
+      "Pydantic"
     ],
     "highlights": [
-      "Implemented an on-device RAG engine using INT8-quantized ONNX models (nomic-embed-text-v1.5) and ONNX Runtime CPU inference for zero-cost search.",
-      "Architected a single-document NoSQL schema in MongoDB aggregating PDF text, sentence vector caches, flashcards, and gamified progress tracking.",
-      "Built topic-aware context window slicing to dynamically pass top-k semantically relevant sentence chunks into Groq LLM prompts.",
-      "Developed a Socratic AI Tutor & Quiz Generator with regex-assisted JSON parsing and adaptive study schedule generators."
+      "PDF to notebook pipeline storing extracted text, summaries, and topics in MongoDB.",
+      "Local int8 ONNX embeddings (nomic-embed-text-v1.5) for topic-aware text slicing.",
+      "Integrated Socratic tutor ('Talk to Doc') utilizing RAG-style topic context.",
+      "Gamified learning with task scheduling, quiz scoring, and achievement tracking."
     ],
-    "repoName": "mind-palace",
-    "repositoryUrl": "https://github.com/vishnuj-n/mind-palace",
+    "repoName": "mind-palace-study-tool",
+    "repositoryUrl": "https://github.com/Vishnuj-n/mind-palace-study-tool",
     "stars": 0,
-    "forks": 0,
+    "forks": 2,
     "license": null,
-    "languages": {},
-    "createdAt": "2026-08-13T09:11:11.566Z",
-    "updatedAt": "2026-08-13T09:11:11.566Z",
-    "pushedAt": "2026-08-13T09:11:11.566Z"
+    "languages": {
+      "Python": 127916,
+      "PowerShell": 1754
+    },
+    "createdAt": "2025-12-08T06:00:54Z",
+    "updatedAt": "2026-08-13T14:46:12Z",
+    "pushedAt": "2026-08-13T14:44:49Z"
   },
   {
     "title": "FocusPlay",
@@ -212,8 +215,8 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T09:11:11.566Z",
-    "updatedAt": "2026-08-13T09:11:11.566Z",
-    "pushedAt": "2026-08-13T09:11:11.566Z"
+    "createdAt": "2026-08-13T14:51:55.848Z",
+    "updatedAt": "2026-08-13T14:51:55.848Z",
+    "pushedAt": "2026-08-13T14:51:55.848Z"
   }
 ]
