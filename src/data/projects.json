@@ -75,44 +75,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T07:16:50.616Z",
-    "updatedAt": "2026-08-13T07:16:50.618Z",
-    "pushedAt": "2026-08-13T07:16:50.618Z"
-  },
-  {
-    "title": "WalletOS",
-    "summary": "API-first wallet management platform for wallet operations, transaction history, tenant-based auth, and audit logging built in an Nx monorepo.",
-    "category": "FinTech & Backend Systems",
-    "date": "2026-05",
-    "tier": 2,
-    "priority": 90,
-    "techStack": [
-      "TypeScript",
-      "Express",
-      "Next.js",
-      "Prisma",
-      "PostgreSQL",
-      "Supabase",
-      "Nx",
-      "Docker",
-      "Zod",
-      "Pino"
-    ],
-    "highlights": [
-      "Engineered pessimistic locking (SELECT FOR UPDATE) with lexicographic lock ordering to prevent double-spending and deadlocks under concurrent writes.",
-      "Architected a three-app Nx monorepo (Express API, Next.js user UI, Next.js admin dashboard) with isolated auth boundaries.",
-      "Enforced 30-day write idempotency, request fingerprinting, and database-level write/update revocation on immutable audit logs.",
-      "Built an asynchronous webhook delivery subsystem featuring HMAC-SHA256 signing, DNS-based SSRF protection, and circuit breakers."
-    ],
-    "repoName": "wallet-os",
-    "repositoryUrl": "https://github.com/vishnuj-n/wallet-os",
-    "stars": 0,
-    "forks": 0,
-    "license": null,
-    "languages": {},
-    "createdAt": "2026-08-13T07:16:50.619Z",
-    "updatedAt": "2026-08-13T07:16:50.619Z",
-    "pushedAt": "2026-08-13T07:16:50.619Z"
+    "createdAt": "2026-08-13T08:38:50.180Z",
+    "updatedAt": "2026-08-13T08:38:50.182Z",
+    "pushedAt": "2026-08-13T08:38:50.182Z"
   },
   {
     "title": "Zero-Maintenance Portfolio System",
@@ -148,13 +113,13 @@
     "license": null,
     "languages": {
       "Vue": 74508,
-      "JavaScript": 70140,
+      "JavaScript": 70510,
       "CSS": 15170,
       "HTML": 1025
     },
     "createdAt": "2026-08-02T17:37:31Z",
-    "updatedAt": "2026-08-13T07:00:46Z",
-    "pushedAt": "2026-08-13T07:00:28Z"
+    "updatedAt": "2026-08-13T07:32:59Z",
+    "pushedAt": "2026-08-13T07:32:24Z"
   },
   {
     "title": "Forge CLI",
@@ -185,9 +150,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T07:16:50.619Z",
-    "updatedAt": "2026-08-13T07:16:50.619Z",
-    "pushedAt": "2026-08-13T07:16:50.619Z"
+    "createdAt": "2026-08-13T08:38:50.182Z",
+    "updatedAt": "2026-08-13T08:38:50.182Z",
+    "pushedAt": "2026-08-13T08:38:50.182Z"
   },
   {
     "title": "Mind Palace Study Tool",
@@ -217,9 +182,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T07:16:50.619Z",
-    "updatedAt": "2026-08-13T07:16:50.619Z",
-    "pushedAt": "2026-08-13T07:16:50.619Z"
+    "createdAt": "2026-08-13T08:38:50.182Z",
+    "updatedAt": "2026-08-13T08:38:50.182Z",
+    "pushedAt": "2026-08-13T08:38:50.182Z"
   },
   {
     "title": "FocusPlay",
@@ -247,8 +212,8 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T07:16:50.619Z",
-    "updatedAt": "2026-08-13T07:16:50.619Z",
-    "pushedAt": "2026-08-13T07:16:50.619Z"
+    "createdAt": "2026-08-13T08:38:50.182Z",
+    "updatedAt": "2026-08-13T08:38:50.182Z",
+    "pushedAt": "2026-08-13T08:38:50.182Z"
   }
 ]

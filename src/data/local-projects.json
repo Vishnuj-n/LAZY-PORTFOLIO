@@ -16,22 +16,6 @@
     ]
   },
   {
-    "repoName": "wallet-os",
-    "title": "WalletOS",
-    "summary": "API-first wallet management platform for wallet operations, transaction history, tenant-based auth, and audit logging built in an Nx monorepo.",
-    "category": "FinTech & Backend Systems",
-    "date": "2026-05",
-    "tier": 2,
-    "priority": 90,
-    "techStack": ["TypeScript", "Express", "Next.js", "Prisma", "PostgreSQL", "Supabase", "Nx", "Docker", "Zod", "Pino"],
-    "highlights": [
-      "Engineered pessimistic locking (SELECT FOR UPDATE) with lexicographic lock ordering to prevent double-spending and deadlocks under concurrent writes.",
-      "Architected a three-app Nx monorepo (Express API, Next.js user UI, Next.js admin dashboard) with isolated auth boundaries.",
-      "Enforced 30-day write idempotency, request fingerprinting, and database-level write/update revocation on immutable audit logs.",
-      "Built an asynchronous webhook delivery subsystem featuring HMAC-SHA256 signing, DNS-based SSRF protection, and circuit breakers."
-    ]
-  },
-  {
     "repoName": "forge-cli",
     "title": "Forge CLI",
     "summary": "Windows CLI written in Go that automates project initialization from reusable templates by orchestrating Git, Python, uv, and npm.",
