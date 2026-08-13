@@ -3,6 +3,11 @@ name: Portfolio Issue Intake Automation
 on:
   issues:
     types: [opened, labeled]
+  workflow_dispatch:
+    inputs:
+      issue_body:
+        description: 'Issue body to process'
+        required: false
 
 permissions:
   contents: write
@@ -10,7 +15,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: issue-intake-${{ github.event.issue.number }}
+  group: issue-intake-${{ github.event.issue.number || github.run_id }}
   cancel-in-progress: true
 
 jobs:
@@ -18,7 +23,7 @@ jobs:
     name: Process Issue Intake
     environment: Production
     # Safest Multi-Layer Owner Security Gate
-    if: github.event.issue.author_association == 'OWNER' && github.actor == github.repository_owner
+    if: (github.event_name == 'workflow_dispatch') || (github.event.issue.author_association == 'OWNER' && github.actor == github.repository_owner)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -31,7 +36,7 @@ jobs:
 
       - name: Run Issue Parser Engine
         env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_BODY: ${{ inputs.issue_body || github.event.issue.body }}
           ISSUE_LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -42,9 +47,9 @@ jobs:
         id: cpr
         uses: peter-evans/create-pull-request@v6
         with:
-          commit-message: "feat(intake): update portfolio dataset from issue #${{ github.event.issue.number }}"
-          branch: "intake/issue-${{ github.event.issue.number }}"
-          title: "intake: dataset update for issue #${{ github.event.issue.number }}"
+          commit-message: "feat(intake): update portfolio dataset from issue #${{ github.event.issue.number || 'manual' }}"
+          branch: "intake/issue-${{ github.event.issue.number || github.run_id }}"
+          title: "intake: dataset update for issue #${{ github.event.issue.number || 'manual' }}"
           body: |
             Automated issue intake update triggered by @${{ github.actor }}.
             
@@ -52,7 +57,7 @@ jobs:
           labels: "intake:automated"
 
       - name: Comment PR Link on Issue
-        if: success() && steps.cpr.outputs.pull-request-number
+        if: success() && github.event.issue.number && steps.cpr.outputs.pull-request-number
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_URL: ${{ steps.cpr.outputs.pull-request-url }}
@@ -62,7 +67,7 @@ jobs:
           gh issue comment "$ISSUE_NUM" --body "🚀 **Automated Intake Update:** Generated PR [#${PR_NUM}](${PR_URL}) to review and apply the dataset changes."
 
       - name: Comment Failure on Issue
-        if: failure()
+        if: failure() && github.event.issue.number
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_NUM: ${{ github.event.issue.number }}
@@ -71,5 +76,24 @@ jobs:
         run: |
           RUN_URL="https://github.com/${REPO}/actions/runs/${RUN_ID}"
           gh issue comment "$ISSUE_NUM" --body "❌ **Automated Intake Failed:** The intake parser workflow encountered an error while processing this issue. [View Workflow Run Logs](${RUN_URL})"
+
+      - name: Notify Telegram on Success
+        if: success() && secrets.TELEGRAM_BOT_TOKEN != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PR_URL: ${{ steps.cpr.outputs.pull-request-url }}
+          PR_NUM: ${{ steps.cpr.outputs.pull-request-number }}
+        run: node scripts/telegram-notify.js --message "Portfolio Issue Intake processed! PR #${PR_NUM} generated: ${PR_URL}" --status success
+
+      - name: Notify Telegram on Failure
+        if: failure() && secrets.TELEGRAM_BOT_TOKEN != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_ID: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+        run: node scripts/telegram-notify.js --message "Portfolio Issue Intake workflow run failed. Check logs: https://github.com/${REPO}/actions/runs/${RUN_ID}" --status failure
+
 
 

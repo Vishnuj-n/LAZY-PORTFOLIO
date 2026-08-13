@@ -35,3 +35,28 @@ jobs:
             --max-time 30 \
             --request POST \
             "$VERCEL_DEPLOY_HOOK_URL"
+
+      - name: Checkout repository
+        if: always()
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        if: always()
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Notify Telegram on Success
+        if: success() && secrets.TELEGRAM_BOT_TOKEN != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/telegram-notify.js --message "Weekly Portfolio Sync completed & triggered production deploy!" --status success
+
+      - name: Notify Telegram on Failure
+        if: failure() && secrets.TELEGRAM_BOT_TOKEN != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/telegram-notify.js --message "Weekly Portfolio Sync failed." --status failure
+
