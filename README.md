@@ -30,7 +30,7 @@ Eventually, your portfolio becomes a snapshot of who you were months ago—not w
 Instead of editing your portfolio website every time you build something new, your portfolio website acts purely as an **aggregator**.
 
 ```text
-[ Your Portfolio Site ] (LAZY-PORTFOLIO)
+[ Your Portfolio Site ] (the-lazy-portfolio)
        │
        ├── Ingests via GitHub API
        │
@@ -45,77 +45,43 @@ Instead of editing your portfolio website every time you build something new, yo
 
 ---
 
-## How It Works
+## 📚 Documentation Index
 
-1. `scripts/fetch-projects.js` paginates the GitHub API and inspects each of your public repositories for a root `PORTFOLIO.json`.
-2. Valid manifests are enriched with repository metadata (stars, forks, license, tech language stats, push dates).
-3. `scripts/verify-assets.js` verifies remote thumbnails and videos to prevent broken links on the live site.
-4. Vue 3 compiles and renders `src/data/projects.json` into responsive editorial layouts.
+To make this system easy to use, customize, and extend, we've broken the documentation down into dedicated guides:
+
+| Guide | Description |
+|---|---|
+| 🛠️ [**Developer & Setup Guide**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md) | Complete step-by-step instructions on setting up the environment, running the ingestion pipeline, deploying to Vercel, and configuring workflows. |
+| 📋 [**`PORTFOLIO.json` Schema**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/schema.md) | Detailed documentation on required and optional fields, manifest validation rules, and the generated metadata schema. |
+| 🤖 [**Onboarding Projects with `npx skills`**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md#option-a-automated-onboarding-with-npx-skills-recommended) | Learn how to use Vercel's `npx skills` tool to install our onboarding agent skill directly into any repository. |
+| 📥 [**Automated Intake System**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md#automated-intake-system-github-issues) | Submit certifications, jobs, and non-repo accomplishments via GitHub Issue templates and let automation create automated PRs for you. |
+| 🎨 [**Design & OKLCH Theme Tokens**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/DESIGN.md) | The editorial visual framework, typography, and OKLCH color token guidelines. |
+| 🏗️ [**Architecture & Roadmap**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/PLAN.md) | Execution phases, core pipeline design, and V1 to V3 system roadmap. |
 
 ---
 
-## Part 1: Setting Up The Portfolio Website
+## Quick Start (30-Second Setup)
 
-Follow these steps to run your portfolio site locally:
+Want to see it run right now? Make sure you have **Node.js v20+** and run:
 
-### 1. Prerequisites
-* **Node.js**: v20 or newer
-* **npm**: v9 or newer
-
-### 2. Installation & Run
 ```bash
 # 1. Clone this repository
-git clone https://github.com/vishnuj-n/LAZY-PORTFOLIO.git
-cd LAZY-PORTFOLIO
+git clone https://github.com/vishnuj-n/the-lazy-portfolio.git
+cd the-lazy-portfolio
 
 # 2. Install dependencies
 npm install
 
-# 3. Configure environment variables
+# 3. Configure credentials (.env)
 cp .env.example .env
-# Edit .env and set GITHUB_USERNAME=your-github-username
+# Edit .env and set your GITHUB_USERNAME and GITHUB_PAT token!
 
-# 4. Fetch public project data and run locally
+# 4. Fetch your project data and start local server
 npm run prepare-data
 npm run dev
 ```
 
-Open `http://localhost:5173` to preview your portfolio site!
-
----
-
-## Part 2: Opting Projects In via `PORTFOLIO.json`
-
-To make any public repository show up on your portfolio site, simply add a `PORTFOLIO.json` file at its root:
-
-```json
-{
-  "title": "StudyLoop",
-  "summary": "Local-first desktop AI tutoring application combining spaced-repetition scheduling with semantic retrieval.",
-  "category": "Educational Technology",
-  "date": "2026-07",
-  "tier": 1,
-  "priority": 100,
-  "techStack": ["Go", "Wails", "Vue 3", "SQLite", "FSRS"]
-}
-```
-
-### Adding Manifests via AI Agents or Master Resume
-
-You don't need to write `PORTFOLIO.json` manually:
-* **Option A (AI Master Prompt)**: Copy the [Agent Prompt from `docs/schema.md`](docs/schema.md#agent-prompt) into ChatGPT, Claude, Gemini, or Cursor inside your project repo. It will inspect your codebase and generate a valid `PORTFOLIO.json`.
-* **Option B (Master Resume + Skill)**: Give your [`master_resume.md`](master_resume.md) to an AI assistant equipped with the `add-to-portfolio` skill to onboard projects across your repos automatically.
-
----
-
-## Deployment & Automated Sync
-
-The portfolio updates automatically without manual re-deployments:
-
-1. Deploy the site to **Vercel** (`main` branch, Node 20+, build command `npm run build`, output `dist`).
-2. Add `GITHUB_PAT` and `GITHUB_USERNAME` to Vercel Environment Variables.
-3. Create a Vercel Deploy Hook and add its URL to GitHub Repository Secrets as `VERCEL_DEPLOY_HOOK_URL`.
-4. GitHub Actions automatically pings the deploy hook weekly (or on manual dispatch), triggering Vercel to re-fetch all `PORTFOLIO.json` manifests across your GitHub repos and rebuild the site.
+For advanced settings, asset verification configs, and deployment guides, check out the [Developer & Setup Guide](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md).
 
 ---
 
@@ -123,24 +89,8 @@ The portfolio updates automatically without manual re-deployments:
 
 * 🟢 **v1 (Completed)**: Automated GitHub API ingestion, `PORTFOLIO.json` schema validation, responsive Vue 3 editorial site.
 * 🟢 **v2 (Completed)**: LLM Master Prompt (`docs/schema.md`) & AI Agent skill (`add-to-portfolio`) for 1-command manifest generation.
-* 🟢 **v3 (Completed)**: **GitHub Issue Templates & Intake Automation** — Add new credentials, experience, or AI/non-repo highlights directly via GitHub Issues (`.github/ISSUE_TEMPLATE`)! Automated workflow (`.github/workflows/issue-intake.yml` & `scripts/parse-issue.js`) parses issues and creates automated PRs.
+* 🟢 **v3 (Completed)**: **GitHub Issue Templates & Intake Automation** — Add new credentials, experience, or AI/non-repo highlights directly via GitHub Issues! Automated workflow parses issues and creates automated PRs.
 * 🟡 **v4 (Active / Next)**: **AI GitHub Actions Pipeline** — Advanced natural-language issue parsing and automated verification via LLM adapters.
-
-
----
-
-## Commands Reference
-
-| Command | Description |
-|---|---|
-| `npm run dev` | Start Vite local development server. |
-| `npm run fetch-data` | Ingest `PORTFOLIO.json` manifests from public GitHub repositories. |
-| `npm run verify-assets` | Validate and sanitize project media URLs. |
-| `npm run prepare-data` | Run `fetch-data` and `verify-assets` in sequence. |
-| `npm test` | Run the automated Node.js test suite. |
-| `npm run build` | Fetch fresh data, verify media assets, and create a production build. |
-| `npm run build:offline` | Build from existing local `projects.json` without network calls. |
-| `npm run preview` | Preview production build (`dist/`) locally. |
 
 ---
 
@@ -150,5 +100,3 @@ Your portfolio shouldn't become another side project.
 The work you're already doing should keep it alive.
 
 Ideas, discussions, and pull requests are welcome!
-
-
