@@ -1,40 +1,5 @@
 [
   {
-    "title": "Zero-Maintenance Portfolio System",
-    "summary": "Automated dark editorial portfolio ingesting public GitHub repositories, verifying media assets, and generating static Vue 3 web applications.",
-    "category": "Web Architecture & Tooling",
-    "date": "2026-08",
-    "tier": 1,
-    "priority": 100,
-    "techStack": [
-      "Vue 3",
-      "Vite",
-      "Tailwind CSS",
-      "Node.js",
-      "Playwright",
-      "OKLCH"
-    ],
-    "highlights": [
-      "Ingests public GitHub repositories automatically via PORTFOLIO.json manifests.",
-      "Verifies remote media assets and validates schema integrity prior to build.",
-      "Built with Vue 3, Vite, and dark editorial OKLCH color tokens."
-    ],
-    "repoName": "the-lazy-portfolio",
-    "repositoryUrl": "https://github.com/Vishnuj-n/the-lazy-portfolio",
-    "stars": 0,
-    "forks": 0,
-    "license": null,
-    "languages": {
-      "Vue": 70646,
-      "JavaScript": 70497,
-      "CSS": 15170,
-      "HTML": 1025
-    },
-    "createdAt": "2026-08-02T17:37:31Z",
-    "updatedAt": "2026-08-13T05:32:06Z",
-    "pushedAt": "2026-08-13T05:32:02Z"
-  },
-  {
     "title": "StudyLoop",
     "summary": "StudyLoop is a local-first desktop application built with Go, Wails, and Vue 3 that guides learners through a structured study workflow using a persistent SQLite study queue, FSRS spaced repetition, and local RAG capabilities.",
     "category": "Educational Technology",
@@ -110,9 +75,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:50:23.601Z",
-    "updatedAt": "2026-08-13T05:50:23.604Z",
-    "pushedAt": "2026-08-13T05:50:23.604Z"
+    "createdAt": "2026-08-13T06:47:45.335Z",
+    "updatedAt": "2026-08-13T06:47:45.338Z",
+    "pushedAt": "2026-08-13T06:47:45.338Z"
   },
   {
     "title": "WalletOS",
@@ -145,9 +110,44 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:50:23.604Z",
-    "updatedAt": "2026-08-13T05:50:23.604Z",
-    "pushedAt": "2026-08-13T05:50:23.604Z"
+    "createdAt": "2026-08-13T06:47:45.338Z",
+    "updatedAt": "2026-08-13T06:47:45.338Z",
+    "pushedAt": "2026-08-13T06:47:45.338Z"
+  },
+  {
+    "title": "Zero-Maintenance Portfolio System",
+    "summary": "Automated dark editorial portfolio ingesting public GitHub repositories, verifying media assets, and generating static Vue 3 web applications.",
+    "category": "Web Architecture & Tooling",
+    "date": "2026-08",
+    "tier": 2,
+    "priority": 88,
+    "techStack": [
+      "Vue 3",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Playwright",
+      "OKLCH"
+    ],
+    "highlights": [
+      "Ingests public GitHub repositories automatically via PORTFOLIO.json manifests.",
+      "Verifies remote media assets and validates schema integrity prior to build.",
+      "Built with Vue 3, Vite, and dark editorial OKLCH color tokens."
+    ],
+    "repoName": "the-lazy-portfolio",
+    "repositoryUrl": "https://github.com/Vishnuj-n/the-lazy-portfolio",
+    "stars": 0,
+    "forks": 0,
+    "license": null,
+    "languages": {
+      "Vue": 70629,
+      "JavaScript": 66739,
+      "CSS": 15170,
+      "HTML": 1025
+    },
+    "createdAt": "2026-08-02T17:37:31Z",
+    "updatedAt": "2026-08-13T06:41:16Z",
+    "pushedAt": "2026-08-13T06:40:43Z"
   },
   {
     "title": "Forge CLI",
@@ -178,9 +178,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:50:23.604Z",
-    "updatedAt": "2026-08-13T05:50:23.604Z",
-    "pushedAt": "2026-08-13T05:50:23.604Z"
+    "createdAt": "2026-08-13T06:47:45.338Z",
+    "updatedAt": "2026-08-13T06:47:45.338Z",
+    "pushedAt": "2026-08-13T06:47:45.338Z"
   },
   {
     "title": "Mind Palace Study Tool",
@@ -210,9 +210,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:50:23.604Z",
-    "updatedAt": "2026-08-13T05:50:23.604Z",
-    "pushedAt": "2026-08-13T05:50:23.604Z"
+    "createdAt": "2026-08-13T06:47:45.338Z",
+    "updatedAt": "2026-08-13T06:47:45.338Z",
+    "pushedAt": "2026-08-13T06:47:45.338Z"
   },
   {
     "title": "FocusPlay",
@@ -240,8 +240,8 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:50:23.604Z",
-    "updatedAt": "2026-08-13T05:50:23.604Z",
-    "pushedAt": "2026-08-13T05:50:23.604Z"
+    "createdAt": "2026-08-13T06:47:45.338Z",
+    "updatedAt": "2026-08-13T06:47:45.338Z",
+    "pushedAt": "2026-08-13T06:47:45.338Z"
   }
 ]

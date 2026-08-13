@@ -132,6 +132,30 @@ async function fetchRepoLanguages(owner, name, { fetchImpl, headers }) {
   return {};
 }
 
+export function resolveMediaUrls(media, username, repoName, branch = 'main') {
+  if (!media || typeof media !== 'object' || Array.isArray(media)) return media;
+  const resolved = { ...media };
+
+  function resolvePath(item) {
+    if (typeof item !== 'string' || !item.trim()) return item;
+    const str = item.trim();
+    if (str.startsWith('http://') || str.startsWith('https://')) return str;
+    const cleanPath = str.replace(/^\.\//, '');
+    return `https://raw.githubusercontent.com/${username}/${repoName}/${branch}/${cleanPath}`;
+  }
+
+  if (typeof resolved.thumbnail === 'string') {
+    resolved.thumbnail = resolvePath(resolved.thumbnail);
+  }
+  if (typeof resolved.videoDemo === 'string') {
+    resolved.videoDemo = resolvePath(resolved.videoDemo);
+  }
+  if (Array.isArray(resolved.gallery)) {
+    resolved.gallery = resolved.gallery.map((item) => resolvePath(item));
+  }
+  return resolved;
+}
+
 async function fetchManifest(repo, username, options) {
   const { fetchImpl, headers, logger, localProjects = new Map() } = options;
   const owner = encodeURIComponent(username);
@@ -151,6 +175,9 @@ async function fetchManifest(repo, username, options) {
   const languages = await fetchRepoLanguages(owner, name, { fetchImpl, headers });
   const cleanManifest = { ...manifest };
   delete cleanManifest.repoName;
+  if (cleanManifest.media) {
+    cleanManifest.media = resolveMediaUrls(cleanManifest.media, username, repo.name, repo.default_branch || 'main');
+  }
 
   return {
     ...cleanManifest,
@@ -259,6 +286,9 @@ export async function fetchPortfolioData({
     if (!fetchedRepoNames.has(key)) {
       const cleanManifest = { ...localManifest };
       delete cleanManifest.repoName;
+      if (cleanManifest.media) {
+        cleanManifest.media = resolveMediaUrls(cleanManifest.media, username, localManifest.repoName, 'main');
+      }
       projects.push({
         ...cleanManifest,
         repoName: localManifest.repoName,

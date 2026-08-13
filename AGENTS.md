@@ -26,3 +26,8 @@ This repository hosts the **Zero-Maintenance Portfolio** system for Vishnu J Nar
 ### 3. Safety & Security
 - Never commit secrets or actual GitHub tokens. Use environment variables defined in `.env.example`.
 - Ensure `.gitignore` properly excludes `.env`, `node_modules/`, `.agents/`, `dist/`, and local scratch files.
+
+### 4. Verification & Auditing
+- When adding or modifying profile properties or UI component templates, run `npm run check-hardcoded` to ensure all profile details are dynamically bound.
+- Run `npm run check-paths` after structural updates to verify no hardcoded machine or absolute file paths exist in the codebase.
+

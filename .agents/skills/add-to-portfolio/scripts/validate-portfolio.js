@@ -62,6 +62,46 @@ function validateHttpsUrl(value, field, errors) {
   }
 }
 
+function validateMediaUrlOrPath(value, field, errors) {
+  if (typeof value !== 'string' || !value || !value.trim()) {
+    errors.push(`${field} must be a non-empty string`);
+    return;
+  }
+  const str = value.trim();
+  if (str.startsWith('http://') || str.startsWith('https://')) {
+    validateHttpsUrl(str, field, errors);
+  } else if (str.startsWith('/') || str.includes('\\') || str.includes('..')) {
+    errors.push(`${field} relative path must be a clean relative path (e.g. assets/dev.png) without drive letters or directory traversal (..)`);
+  }
+}
+
+function validateMediaGroup(value, field, errors) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    errors.push(`${field} must be an object`);
+    return;
+  }
+  const fields = Object.keys(value);
+  if (fields.length === 0) {
+    errors.push(`${field} must be omitted when it has no values`);
+    return;
+  }
+  const allowedFields = new Set(['thumbnail', 'videoDemo', 'gallery']);
+  fields.filter((key) => !allowedFields.has(key)).sort().forEach((key) => {
+    errors.push(`${field}.${key} is not an allowed field`);
+  });
+  if ('thumbnail' in value) validateMediaUrlOrPath(value.thumbnail, `${field}.thumbnail`, errors);
+  if ('videoDemo' in value) validateMediaUrlOrPath(value.videoDemo, `${field}.videoDemo`, errors);
+  if ('gallery' in value) {
+    if (!Array.isArray(value.gallery)) {
+      errors.push(`${field}.gallery must be an array`);
+    } else {
+      value.gallery.forEach((item, index) => {
+        validateMediaUrlOrPath(item, `${field}.gallery[${index}]`, errors);
+      });
+    }
+  }
+}
+
 function validateUrlGroup(value, field, allowedFields, errors) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
     errors.push(`${field} must be an object`);
@@ -113,7 +153,7 @@ export function validateManifest(manifest) {
     validateStringArray(manifest.highlights, 'highlights', errors, 1, 6, 10, 200);
   }
   if (fields.has('media')) {
-    validateUrlGroup(manifest.media, 'media', new Set(['thumbnail', 'videoDemo']), errors);
+    validateMediaGroup(manifest.media, 'media', errors);
   }
   if (fields.has('links')) {
     validateUrlGroup(manifest.links, 'links', new Set(['live', 'documentation']), errors);

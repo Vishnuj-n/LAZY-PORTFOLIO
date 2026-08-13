@@ -32,14 +32,13 @@ scanning other repositories.
 | Field | Type | Behavior when omitted |
 |---|---|---|
 | `highlights` | String array | The UI hides the highlights section. |
-| `media.thumbnail` | HTTPS URL | The UI displays a project monogram or neutral placeholder. |
-| `media.videoDemo` | HTTPS URL | The UI hides the video action. |
+| `media.thumbnail` | HTTPS URL or Relative Path | The UI displays a project monogram or neutral placeholder. |
+| `media.videoDemo` | HTTPS URL or Relative Path | The UI hides the video action. |
+| `media.gallery` | String array (HTTPS URLs / Relative Paths) | The UI hides the screenshot gallery section. |
 | `links.live` | HTTPS URL | The UI hides the live-project action. |
 | `links.documentation` | HTTPS URL | The UI hides the documentation action. |
 
-Optional fields should be omitted when no verified value is available. Do not
-use empty strings, `null`, or placeholder URLs. If `media` or `links` is present,
-it may contain only the documented fields.
+Media items accept either absolute HTTPS URLs or relative repository paths (e.g. `assets/dev.png`). The ingestion pipeline automatically expands relative paths into full `raw.githubusercontent.com` URLs for the repository. Optional fields should be omitted when no verified value is available. Do not use empty strings, `null`, or placeholder URLs. If `media` or `links` is present, it may contain only the documented fields.
 
 ## Minimal Valid Manifest
 

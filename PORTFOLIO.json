@@ -17,5 +17,12 @@
     "Ingests public GitHub repositories automatically via PORTFOLIO.json manifests.",
     "Verifies remote media assets and validates schema integrity prior to build.",
     "Built with Vue 3, Vite, and dark editorial OKLCH color tokens."
-  ]
+  ],
+  "media": {
+    "gallery": [
+      "assets/dev.png",
+      "assets/issue.png",
+      "assets/wokflow.png"
+    ]
+  }
 }

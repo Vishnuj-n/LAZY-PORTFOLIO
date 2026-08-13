@@ -6,6 +6,7 @@ import { test, expect } from 'vitest';
 import {
   fetchPortfolioData,
   githubHeaders,
+  resolveMediaUrls,
   resolveUsername,
   validateManifest,
 } from '../scripts/fetch-projects.js';
@@ -189,5 +190,16 @@ test('prioritizes remote PORTFOLIO.json over local project details, and uses loc
 
   assert.equal(remoteProj.title, 'Remote Remote Title');
   assert.equal(localProj.title, 'Fallback Local Title');
+});
+
+test('resolves relative media paths into absolute raw GitHub content URLs', () => {
+  const media = {
+    thumbnail: 'assets/dev.png',
+    gallery: ['./assets/issue.png', 'https://example.com/external.png'],
+  };
+  const resolved = resolveMediaUrls(media, 'Vishnuj-n', 'the-lazy-portfolio', 'main');
+  assert.equal(resolved.thumbnail, 'https://raw.githubusercontent.com/Vishnuj-n/the-lazy-portfolio/main/assets/dev.png');
+  assert.equal(resolved.gallery[0], 'https://raw.githubusercontent.com/Vishnuj-n/the-lazy-portfolio/main/assets/issue.png');
+  assert.equal(resolved.gallery[1], 'https://example.com/external.png');
 });
 
