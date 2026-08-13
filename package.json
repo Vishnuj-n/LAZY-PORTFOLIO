@@ -7,6 +7,7 @@
     "node": ">=20"
   },
   "scripts": {
+    "predev": "npm run fetch-data",
     "dev": "vite",
     "fetch-data": "node scripts/fetch-projects.js",
     "verify-assets": "node scripts/verify-assets.js",

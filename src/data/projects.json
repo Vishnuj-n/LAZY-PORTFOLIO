@@ -75,9 +75,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T06:47:45.335Z",
-    "updatedAt": "2026-08-13T06:47:45.338Z",
-    "pushedAt": "2026-08-13T06:47:45.338Z"
+    "createdAt": "2026-08-13T07:16:50.616Z",
+    "updatedAt": "2026-08-13T07:16:50.618Z",
+    "pushedAt": "2026-08-13T07:16:50.618Z"
   },
   {
     "title": "WalletOS",
@@ -110,9 +110,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T06:47:45.338Z",
-    "updatedAt": "2026-08-13T06:47:45.338Z",
-    "pushedAt": "2026-08-13T06:47:45.338Z"
+    "createdAt": "2026-08-13T07:16:50.619Z",
+    "updatedAt": "2026-08-13T07:16:50.619Z",
+    "pushedAt": "2026-08-13T07:16:50.619Z"
   },
   {
     "title": "Zero-Maintenance Portfolio System",
@@ -134,20 +134,27 @@
       "Verifies remote media assets and validates schema integrity prior to build.",
       "Built with Vue 3, Vite, and dark editorial OKLCH color tokens."
     ],
+    "media": {
+      "gallery": [
+        "https://raw.githubusercontent.com/vishnuj-n/the-lazy-portfolio/main/assets/dev.png",
+        "https://raw.githubusercontent.com/vishnuj-n/the-lazy-portfolio/main/assets/issue.png",
+        "https://raw.githubusercontent.com/vishnuj-n/the-lazy-portfolio/main/assets/wokflow.png"
+      ]
+    },
     "repoName": "the-lazy-portfolio",
     "repositoryUrl": "https://github.com/Vishnuj-n/the-lazy-portfolio",
     "stars": 0,
     "forks": 0,
     "license": null,
     "languages": {
-      "Vue": 70629,
-      "JavaScript": 66739,
+      "Vue": 74508,
+      "JavaScript": 70140,
       "CSS": 15170,
       "HTML": 1025
     },
     "createdAt": "2026-08-02T17:37:31Z",
-    "updatedAt": "2026-08-13T06:41:16Z",
-    "pushedAt": "2026-08-13T06:40:43Z"
+    "updatedAt": "2026-08-13T07:00:46Z",
+    "pushedAt": "2026-08-13T07:00:28Z"
   },
   {
     "title": "Forge CLI",
@@ -178,9 +185,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T06:47:45.338Z",
-    "updatedAt": "2026-08-13T06:47:45.338Z",
-    "pushedAt": "2026-08-13T06:47:45.338Z"
+    "createdAt": "2026-08-13T07:16:50.619Z",
+    "updatedAt": "2026-08-13T07:16:50.619Z",
+    "pushedAt": "2026-08-13T07:16:50.619Z"
   },
   {
     "title": "Mind Palace Study Tool",
@@ -210,9 +217,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T06:47:45.338Z",
-    "updatedAt": "2026-08-13T06:47:45.338Z",
-    "pushedAt": "2026-08-13T06:47:45.338Z"
+    "createdAt": "2026-08-13T07:16:50.619Z",
+    "updatedAt": "2026-08-13T07:16:50.619Z",
+    "pushedAt": "2026-08-13T07:16:50.619Z"
   },
   {
     "title": "FocusPlay",
@@ -240,8 +247,8 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T06:47:45.338Z",
-    "updatedAt": "2026-08-13T06:47:45.338Z",
-    "pushedAt": "2026-08-13T06:47:45.338Z"
+    "createdAt": "2026-08-13T07:16:50.619Z",
+    "updatedAt": "2026-08-13T07:16:50.619Z",
+    "pushedAt": "2026-08-13T07:16:50.619Z"
   }
 ]

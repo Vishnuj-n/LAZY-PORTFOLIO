@@ -10,10 +10,10 @@ import { validateManifest } from '../.agents/skills/add-to-portfolio/scripts/val
 export { validateManifest };
 
 export async function loadLocalProjects(localPath = DEFAULT_LOCAL_PROJECTS) {
+  const map = new Map();
   try {
     const raw = await readFile(localPath, 'utf8');
     const data = JSON.parse(raw);
-    const map = new Map();
     const list = Array.isArray(data) ? data : Object.values(data);
     for (const item of list) {
       if (item && item.repoName && typeof item.repoName === 'string') {
@@ -23,10 +23,20 @@ export async function loadLocalProjects(localPath = DEFAULT_LOCAL_PROJECTS) {
         }
       }
     }
-    return map;
-  } catch {
-    return new Map();
-  }
+  } catch {}
+
+  try {
+    const rootPath = resolve('PORTFOLIO.json');
+    const rootRaw = await readFile(rootPath, 'utf8');
+    const rootManifest = JSON.parse(rootRaw);
+    const errors = validateManifest(rootManifest);
+    if (errors.length === 0) {
+      const repoName = rootManifest.repoName || 'the-lazy-portfolio';
+      map.set(repoName.toLowerCase(), { ...rootManifest, repoName });
+    }
+  } catch {}
+
+  return map;
 }
 
 export function resolveUsername(env = process.env) {
