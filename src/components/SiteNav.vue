@@ -1,10 +1,15 @@
 <script setup>
 import { ref, computed } from 'vue';
+import profileData from '../data/profile.json';
 
 const props = defineProps({
   hasSelectedWork: Boolean,
   hasProjects: Boolean,
   hasCredentials: Boolean,
+  profile: {
+    type: Object,
+    default: () => profileData,
+  },
 });
 
 const activeNav = ref('');
@@ -42,11 +47,11 @@ const links = computed(() => [
     <div class="flex items-center justify-between px-6 md:px-8 py-4 max-w-7xl mx-auto">
       <a
         href="#top"
-        aria-label="Vishnu JN. homepage"
+        :aria-label="`${profile.brandName} homepage`"
         style="font-family: var(--font-display); font-weight: 600; font-size: 17px; color: var(--foreground); text-decoration: none; letter-spacing: -0.01em;"
         @click="closeMobileMenu"
       >
-        Vishnu JN.
+        {{ profile.brandName }}
       </a>
 
       <!-- Desktop Navigation Links -->
@@ -69,7 +74,7 @@ const links = computed(() => [
           {{ link.label }}
         </a>
         <a
-          href="https://github.com/Vishnuj-n"
+          :href="profile.github"
           target="_blank"
           rel="noreferrer"
           aria-label="GitHub profile"
@@ -128,7 +133,7 @@ const links = computed(() => [
         {{ link.label }}
       </a>
       <a
-        href="https://github.com/Vishnuj-n"
+        :href="profile.github"
         target="_blank"
         rel="noreferrer"
         @click="closeMobileMenu"

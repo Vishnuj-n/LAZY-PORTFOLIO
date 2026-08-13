@@ -21,6 +21,12 @@ const props = defineProps({
 
 const avatarFailed = ref(false);
 
+const initials = computed(() => {
+  const first = props.profile.firstName?.[0] || '';
+  const last = props.profile.lastName?.[0] || '';
+  return `${first}${last}`.toUpperCase() || 'VN';
+});
+
 // Generic computed list built iteratively using a while loop directly from JSON dataset
 const recentExperience = computed(() => {
   const result = [];
@@ -85,7 +91,7 @@ const recentExperience = computed(() => {
             <img
               v-if="!avatarFailed"
               src="/picture.png"
-              alt="Vishnu J Narayanan"
+              :alt="profile.name"
               style="width: 100%; height: 100%; object-fit: cover;"
               @error="avatarFailed = true"
             />
@@ -129,18 +135,23 @@ const recentExperience = computed(() => {
             Contact Me
           </a>
           <a
-            href="https://github.com/Vishnuj-n"
+            :href="profile.resume || '/resume.pdf'"
             target="_blank"
             rel="noreferrer"
             style="font-family: var(--font-sans); font-size: 14px; font-weight: 500; padding: 10px 22px; background: transparent; color: var(--foreground); border-radius: var(--radius); border: 1px solid var(--border); text-decoration: none; transition: border-color 0.15s;"
-            class="hover:border-[rgba(240,237,232,0.3)]"
+            class="hover:border-[rgba(240,237,232,0.3)] flex items-center gap-2"
           >
-            View Résumé ↗
+            <span>View Résumé</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
           </a>
 
           <div class="flex items-center gap-2 ml-1">
             <a
-              href="https://github.com/Vishnuj-n"
+              :href="profile.github"
               target="_blank"
               rel="noreferrer"
               title="GitHub"
@@ -152,7 +163,7 @@ const recentExperience = computed(() => {
               </svg>
             </a>
             <a
-              href="https://linkedin.com/in/vishnu-jn"
+              :href="profile.linkedin"
               target="_blank"
               rel="noreferrer"
               title="LinkedIn"
@@ -164,7 +175,7 @@ const recentExperience = computed(() => {
               </svg>
             </a>
             <a
-              href="mailto:vishnujn2005@gmail.com"
+              :href="`mailto:${profile.email}`"
               title="Email"
               style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: var(--radius); border: 1px solid var(--border); color: var(--muted-foreground); transition: color 0.15s, border-color 0.15s;"
               class="hover:text-[var(--foreground)] hover:border-[rgba(240,237,232,0.25)]"
@@ -206,7 +217,7 @@ const recentExperience = computed(() => {
           <img
             v-if="!avatarFailed"
             src="/picture.png"
-            alt="Vishnu J Narayanan"
+            :alt="profile.name"
             style="width: 100%; height: 100%; object-fit: cover;"
             @error="avatarFailed = true"
           />
@@ -215,7 +226,7 @@ const recentExperience = computed(() => {
             class="flex flex-col items-center justify-center h-full p-4 text-center"
             style="background: #161616;"
           >
-            <span style="font-family: var(--font-display); font-size: 28px; font-weight: 600; color: var(--primary);">VN</span>
+            <span style="font-family: var(--font-display); font-size: 28px; font-weight: 600; color: var(--primary);">{{ initials }}</span>
             <span style="font-family: var(--font-mono); font-size: 11px; color: var(--muted-foreground); margin-top: 8px;">Go · Python · AI</span>
           </div>
         </div>

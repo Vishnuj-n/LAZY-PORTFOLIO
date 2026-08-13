@@ -7,7 +7,7 @@
       class="max-w-5xl mx-auto"
     >
       <span style="font-family: var(--font-display); font-weight: 600; font-size: 15px; color: var(--foreground);">
-        Vishnu JN.
+        {{ profile.brandName }}
       </span>
       <p style="font-family: var(--font-sans); font-size: 12px; color: var(--muted-foreground);">
         © 2026 · Built with intent from public GitHub manifests.
@@ -15,3 +15,7 @@
     </footer>
   </div>
 </template>
+
+<script setup>
+import profile from './data/profile.json';
+</script>

@@ -1,5 +1,6 @@
 {
   "name": "Vishnu J Narayanan",
+  "brandName": "Vishnu JN.",
   "firstName": "Vishnu J",
   "lastName": "Narayanan",
   "role": "Software Engineering Student",
@@ -7,5 +8,6 @@
   "summary": "Backend Systems & AI Applications Engineer building local-first software around real workflow friction, learning retention systems, and developer automation.",
   "github": "https://github.com/Vishnuj-n",
   "linkedin": "https://linkedin.com/in/vishnu-jn",
-  "email": "vishnujn2005@gmail.com"
+  "email": "vishnujn2005@gmail.com",
+  "resume": "/resume.pdf"
 }

@@ -21,7 +21,8 @@
     "prebuild": "npm run prepare-data",
     "build": "vite build",
     "build:offline": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check-hardcoded": "node scripts/check-hardcoded-details.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.1.0",

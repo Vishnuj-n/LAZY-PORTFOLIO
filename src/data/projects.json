@@ -1,5 +1,40 @@
 [
   {
+    "title": "Zero-Maintenance Portfolio System",
+    "summary": "Automated dark editorial portfolio ingesting public GitHub repositories, verifying media assets, and generating static Vue 3 web applications.",
+    "category": "Web Architecture & Tooling",
+    "date": "2026-08",
+    "tier": 1,
+    "priority": 100,
+    "techStack": [
+      "Vue 3",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Playwright",
+      "OKLCH"
+    ],
+    "highlights": [
+      "Ingests public GitHub repositories automatically via PORTFOLIO.json manifests.",
+      "Verifies remote media assets and validates schema integrity prior to build.",
+      "Built with Vue 3, Vite, and dark editorial OKLCH color tokens."
+    ],
+    "repoName": "the-lazy-portfolio",
+    "repositoryUrl": "https://github.com/Vishnuj-n/the-lazy-portfolio",
+    "stars": 0,
+    "forks": 0,
+    "license": null,
+    "languages": {
+      "Vue": 69069,
+      "JavaScript": 54633,
+      "CSS": 15170,
+      "HTML": 1025
+    },
+    "createdAt": "2026-08-02T17:37:31Z",
+    "updatedAt": "2026-08-04T08:34:05Z",
+    "pushedAt": "2026-08-13T04:11:44Z"
+  },
+  {
     "title": "StudyLoop",
     "summary": "StudyLoop is a local-first desktop application built with Go, Wails, and Vue 3 that guides learners through a structured study workflow using a persistent SQLite study queue, FSRS spaced repetition, and local RAG capabilities.",
     "category": "Educational Technology",
@@ -30,11 +65,11 @@
     "forks": 0,
     "license": null,
     "languages": {
-      "Go": 856292,
-      "Vue": 428784,
-      "JavaScript": 76580,
+      "Go": 861276,
+      "Vue": 429488,
+      "JavaScript": 75665,
       "CSS": 27604,
-      "Python": 21771,
+      "Python": 22567,
       "PLpgSQL": 17552,
       "NSIS": 12428,
       "PowerShell": 11663,
@@ -42,8 +77,8 @@
       "HTML": 1346
     },
     "createdAt": "2026-04-11T14:22:03Z",
-    "updatedAt": "2026-08-03T17:41:43Z",
-    "pushedAt": "2026-08-03T17:38:34Z"
+    "updatedAt": "2026-08-05T12:58:37Z",
+    "pushedAt": "2026-08-09T16:52:53Z"
   },
   {
     "title": "Voice Agent Platform",
@@ -75,9 +110,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-04T08:31:59.879Z",
-    "updatedAt": "2026-08-04T08:31:59.882Z",
-    "pushedAt": "2026-08-04T08:31:59.882Z"
+    "createdAt": "2026-08-13T05:26:21.771Z",
+    "updatedAt": "2026-08-13T05:26:21.774Z",
+    "pushedAt": "2026-08-13T05:26:21.774Z"
   },
   {
     "title": "WalletOS",
@@ -110,9 +145,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-04T08:31:59.882Z",
-    "updatedAt": "2026-08-04T08:31:59.882Z",
-    "pushedAt": "2026-08-04T08:31:59.882Z"
+    "createdAt": "2026-08-13T05:26:21.774Z",
+    "updatedAt": "2026-08-13T05:26:21.774Z",
+    "pushedAt": "2026-08-13T05:26:21.774Z"
   },
   {
     "title": "Forge CLI",
@@ -143,9 +178,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-04T08:31:59.882Z",
-    "updatedAt": "2026-08-04T08:31:59.882Z",
-    "pushedAt": "2026-08-04T08:31:59.882Z"
+    "createdAt": "2026-08-13T05:26:21.774Z",
+    "updatedAt": "2026-08-13T05:26:21.774Z",
+    "pushedAt": "2026-08-13T05:26:21.774Z"
   },
   {
     "title": "Mind Palace Study Tool",
@@ -175,9 +210,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-04T08:31:59.882Z",
-    "updatedAt": "2026-08-04T08:31:59.882Z",
-    "pushedAt": "2026-08-04T08:31:59.882Z"
+    "createdAt": "2026-08-13T05:26:21.774Z",
+    "updatedAt": "2026-08-13T05:26:21.774Z",
+    "pushedAt": "2026-08-13T05:26:21.774Z"
   },
   {
     "title": "FocusPlay",
@@ -205,8 +240,8 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-04T08:31:59.882Z",
-    "updatedAt": "2026-08-04T08:31:59.882Z",
-    "pushedAt": "2026-08-04T08:31:59.882Z"
+    "createdAt": "2026-08-13T05:26:21.774Z",
+    "updatedAt": "2026-08-13T05:26:21.774Z",
+    "pushedAt": "2026-08-13T05:26:21.774Z"
   }
 ]
