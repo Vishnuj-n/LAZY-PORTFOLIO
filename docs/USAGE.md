@@ -149,7 +149,7 @@ If you are using a general-purpose AI assistant without support for local skills
 ---
 
 ### Option C: Manual Manifest Creation
-Create a `PORTFOLIO.json` file in the root of your target repo manually. Refer to the [`docs/schema.md`](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/schema.md) file for the required schema and validation constraints.
+Create a `PORTFOLIO.json` file in the root of your target repo manually. Refer to the [`docs/schema.md`](docs/schema.md) file for the required schema and validation constraints.
 
 You can validate it locally in your portfolio workspace:
 ```bash

@@ -1,7 +1,7 @@
 # Sprint Plan: Zero-Maintenance Portfolio
 
 ## Sprint Goal
-Build and deploy a zero-maintenance, automated developer portfolio powered by Vite, Vue 3, Tailwind CSS, and GitHub Actions, conforming to [PLAN.md](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/PLAN.md) and [DESIGN.md](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/DESIGN.md).
+Build and deploy a zero-maintenance, automated developer portfolio powered by Vite, Vue 3, Tailwind CSS, and GitHub Actions, conforming to [PLAN.md](PLAN.md) and [DESIGN.md](DESIGN.md).
 
 ---
 

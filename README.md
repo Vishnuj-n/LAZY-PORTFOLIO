@@ -51,12 +51,12 @@ To make this system easy to use, customize, and extend, we've broken the documen
 
 | Guide | Description |
 |---|---|
-| 🛠️ [**Developer & Setup Guide**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md) | Complete step-by-step instructions on setting up the environment, running the ingestion pipeline, deploying to Vercel, and configuring workflows. |
-| 📋 [**`PORTFOLIO.json` Schema**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/schema.md) | Detailed documentation on required and optional fields, manifest validation rules, and the generated metadata schema. |
-| 🤖 [**Onboarding Projects with `npx skills`**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md#option-a-automated-onboarding-with-npx-skills-recommended) | Learn how to use Vercel's `npx skills` tool to install our onboarding agent skill directly into any repository. |
-| 📥 [**Automated Intake System**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md#automated-intake-system-github-issues) | Submit certifications, jobs, and non-repo accomplishments via GitHub Issue templates and let automation create automated PRs for you. |
-| 🎨 [**Design & OKLCH Theme Tokens**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/DESIGN.md) | The editorial visual framework, typography, and OKLCH color token guidelines. |
-| 🏗️ [**Architecture & Roadmap**](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/PLAN.md) | Execution phases, core pipeline design, and V1 to V3 system roadmap. |
+| 🛠️ [**Developer & Setup Guide**](docs/USAGE.md) | Complete step-by-step instructions on setting up the environment, running the ingestion pipeline, deploying to Vercel, and configuring workflows. |
+| 📋 [**`PORTFOLIO.json` Schema**](docs/schema.md) | Detailed documentation on required and optional fields, manifest validation rules, and the generated metadata schema. |
+| 🤖 [**Onboarding Projects with `npx skills`**](docs/USAGE.md#option-a-automated-onboarding-with-npx-skills-recommended) | Learn how to use Vercel's `npx skills` tool to install our onboarding agent skill directly into any repository. |
+| 📥 [**Automated Intake System**](docs/USAGE.md#automated-intake-system-github-issues) | Submit certifications, jobs, and non-repo accomplishments via GitHub Issue templates and let automation create automated PRs for you. |
+| 🎨 [**Design & OKLCH Theme Tokens**](docs/DESIGN.md) | The editorial visual framework, typography, and OKLCH color token guidelines. |
+| 🏗️ [**Architecture & Roadmap**](docs/PLAN.md) | Execution phases, core pipeline design, and V1 to V3 system roadmap. |
 
 ---
 
@@ -81,7 +81,7 @@ npm run prepare-data
 npm run dev
 ```
 
-For advanced settings, asset verification configs, and deployment guides, check out the [Developer & Setup Guide](file:///c:/Users/vishn/PROJECT/AUTO%20PORTOFLIO/docs/USAGE.md).
+For advanced settings, asset verification configs, and deployment guides, check out the [Developer & Setup Guide](docs/USAGE.md).
 
 ---
 
