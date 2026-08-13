@@ -3,8 +3,8 @@
   "summary": "Automated dark editorial portfolio ingesting public GitHub repositories, verifying media assets, and generating static Vue 3 web applications.",
   "category": "Web Architecture & Tooling",
   "date": "2026-08",
-  "tier": 1,
-  "priority": 100,
+  "tier": 2,
+  "priority": 88,
   "techStack": [
     "Vue 3",
     "Vite",

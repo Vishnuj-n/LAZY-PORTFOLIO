@@ -31,8 +31,8 @@
       "HTML": 1025
     },
     "createdAt": "2026-08-02T17:37:31Z",
-    "updatedAt": "2026-08-13T05:28:17Z",
-    "pushedAt": "2026-08-13T05:28:10Z"
+    "updatedAt": "2026-08-13T05:32:06Z",
+    "pushedAt": "2026-08-13T05:32:02Z"
   },
   {
     "title": "StudyLoop",
@@ -110,16 +110,16 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:30:43.423Z",
-    "updatedAt": "2026-08-13T05:30:43.425Z",
-    "pushedAt": "2026-08-13T05:30:43.425Z"
+    "createdAt": "2026-08-13T05:50:23.601Z",
+    "updatedAt": "2026-08-13T05:50:23.604Z",
+    "pushedAt": "2026-08-13T05:50:23.604Z"
   },
   {
     "title": "WalletOS",
     "summary": "API-first wallet management platform for wallet operations, transaction history, tenant-based auth, and audit logging built in an Nx monorepo.",
     "category": "FinTech & Backend Systems",
     "date": "2026-05",
-    "tier": 1,
+    "tier": 2,
     "priority": 90,
     "techStack": [
       "TypeScript",
@@ -145,9 +145,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:30:43.425Z",
-    "updatedAt": "2026-08-13T05:30:43.425Z",
-    "pushedAt": "2026-08-13T05:30:43.425Z"
+    "createdAt": "2026-08-13T05:50:23.604Z",
+    "updatedAt": "2026-08-13T05:50:23.604Z",
+    "pushedAt": "2026-08-13T05:50:23.604Z"
   },
   {
     "title": "Forge CLI",
@@ -178,9 +178,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:30:43.425Z",
-    "updatedAt": "2026-08-13T05:30:43.425Z",
-    "pushedAt": "2026-08-13T05:30:43.425Z"
+    "createdAt": "2026-08-13T05:50:23.604Z",
+    "updatedAt": "2026-08-13T05:50:23.604Z",
+    "pushedAt": "2026-08-13T05:50:23.604Z"
   },
   {
     "title": "Mind Palace Study Tool",
@@ -210,9 +210,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:30:43.425Z",
-    "updatedAt": "2026-08-13T05:30:43.425Z",
-    "pushedAt": "2026-08-13T05:30:43.425Z"
+    "createdAt": "2026-08-13T05:50:23.604Z",
+    "updatedAt": "2026-08-13T05:50:23.604Z",
+    "pushedAt": "2026-08-13T05:50:23.604Z"
   },
   {
     "title": "FocusPlay",
@@ -240,8 +240,8 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T05:30:43.425Z",
-    "updatedAt": "2026-08-13T05:30:43.425Z",
-    "pushedAt": "2026-08-13T05:30:43.425Z"
+    "createdAt": "2026-08-13T05:50:23.604Z",
+    "updatedAt": "2026-08-13T05:50:23.604Z",
+    "pushedAt": "2026-08-13T05:50:23.604Z"
   }
 ]

@@ -12,17 +12,17 @@ const BASE_STACK = [
   {
     category: 'Backend & Systems',
     desc: 'Core languages, APIs, and data stores built for reliability and throughput',
-    tags: ['Go', 'Python', 'REST APIs', 'PostgreSQL', 'SQLite'],
+    tags: ['Python', 'Go', 'REST APIs', 'PostgreSQL', 'SQLite'],
   },
   {
     category: 'Developer Tooling & DevOps',
     desc: 'Environment tooling, containerisation, and API testing workflows',
-    tags: ['Docker', 'Git', 'Linux CLI', 'Postman', 'Wails'],
+    tags: ['Docker', 'Git', 'Linux', 'Postman', 'Wails'],
   },
   {
     category: 'AI & Workflow Engines',
     desc: 'Local-first intelligence, vector search, and spaced-repetition schedulers',
-    tags: ['FSRS Spaced Repetition', 'RAG Pipelines', 'sqlite-vec', 'ONNX Runtime', 'LangChain'],
+    tags: ['FSRS Spaced Repetition', 'RAG Pipelines', 'sqlite-vec', 'ONNX Runtime'],
   },
 ];
 

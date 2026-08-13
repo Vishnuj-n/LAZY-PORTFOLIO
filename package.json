@@ -22,7 +22,8 @@
     "build": "vite build",
     "build:offline": "vite build",
     "preview": "vite preview",
-    "check-hardcoded": "node scripts/check-hardcoded-details.js"
+    "check-hardcoded": "node scripts/check-hardcoded-details.js",
+    "check-pat": "node scripts/check-pat.js"
   },
   "dependencies": {
     "@fontsource/inter": "^5.1.0",

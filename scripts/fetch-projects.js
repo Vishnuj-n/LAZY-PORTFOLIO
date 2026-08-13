@@ -205,7 +205,17 @@ export async function fetchPortfolioData({
   logger = console,
   write = true,
 } = {}) {
-  const headers = githubHeaders(token);
+  let activeToken = token;
+  if (!activeToken) {
+    try {
+      const dotenvContent = await readFile(resolve('.env'), 'utf8');
+      const match = dotenvContent.match(/^\s*GITHUB_PAT\s*=\s*(.+)$/m);
+      if (match) {
+        activeToken = match[1].trim().replace(/^['"]|['"]$/g, '');
+      }
+    } catch {}
+  }
+  const headers = githubHeaders(activeToken);
   const localProjects = localProjectsMap || await loadLocalProjects(localProjectsPath);
 
   const reposUrl = `${API_ROOT}/users/${encodeURIComponent(username)}/repos?type=owner&sort=full_name&per_page=100`;

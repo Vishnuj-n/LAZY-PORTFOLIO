@@ -1,22 +1,5 @@
 [
   {
-    "repoName": "studyloop",
-    "title": "Study Workflow System (StudyLoop)",
-    "summary": "Local-first desktop application built with Go, Wails, Vue 3, SQLite, and FSRS focused on guided learning workflows, spaced repetition, and offline RAG.",
-    "category": "Educational Technology",
-    "date": "2026-07",
-    "tier": 1,
-    "priority": 100,
-    "techStack": ["Go", "Wails", "Vue 3", "SQLite", "sqlite-vec", "ONNX Runtime", "FSRS", "OpenAI API"],
-    "highlights": [
-      "Driven by a persistent SQLite study queue enforcing deterministic priority ordering and crash-resilient session recovery.",
-      "Integrates FSRS (Free Spaced Repetition Scheduler) algorithm for optimal flashcard retention and review session management.",
-      "Uses ONNX Runtime local inference and sqlite-vec (vec0) for offline vector embeddings and topic-scoped RAG retrieval.",
-      "Built with Go backend desktop shell using Wails v2 and Vue 3 frontend with hash-based routing.",
-      "Implements a 2-strike Socratic rescue pipeline to remediate repeated quiz failures before unblocking progression."
-    ]
-  },
-  {
     "repoName": "voice-agent-platform",
     "title": "Voice Agent Platform",
     "summary": "Modular voice agent system built with Python, FastAPI, PydanticAI, PostgreSQL, pgvector, and WebSockets for real-time speech pipelines and RAG workflows.",
@@ -38,7 +21,7 @@
     "summary": "API-first wallet management platform for wallet operations, transaction history, tenant-based auth, and audit logging built in an Nx monorepo.",
     "category": "FinTech & Backend Systems",
     "date": "2026-05",
-    "tier": 1,
+    "tier": 2,
     "priority": 90,
     "techStack": ["TypeScript", "Express", "Next.js", "Prisma", "PostgreSQL", "Supabase", "Nx", "Docker", "Zod", "Pino"],
     "highlights": [
