@@ -194,7 +194,7 @@ const recentExperience = computed(() => {
             <div style="font-family: var(--font-mono); font-size: 11px; color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 5px;">GPA / CGPA</div>
           </div>
           <div>
-            <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--foreground); line-height: 1;">3+</div>
+            <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--foreground); line-height: 1;">2</div>
             <div style="font-family: var(--font-mono); font-size: 11px; color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 5px;">Featured Systems</div>
           </div>
           <div>
@@ -202,8 +202,8 @@ const recentExperience = computed(() => {
             <div style="font-family: var(--font-mono); font-size: 11px; color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 5px;">Internship</div>
           </div>
           <div>
-            <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--foreground); line-height: 1;">1</div>
-            <div style="font-family: var(--font-mono); font-size: 11px; color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 5px;">AI Minor</div>
+            <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--foreground); line-height: 1;">5+</div>
+            <div style="font-family: var(--font-mono); font-size: 11px; color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 5px;">Hackathons Participated</div>
           </div>
         </div>
       </div>
