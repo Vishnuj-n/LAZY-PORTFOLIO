@@ -31,11 +31,20 @@ export function isGoogleDriveUrl(value) {
   }
 }
 
+export function isYouTubeUrl(value) {
+  try {
+    const host = new URL(value).hostname;
+    return host.includes('youtube.com') || host.includes('youtu.be');
+  } catch {
+    return false;
+  }
+}
+
 function acceptableResponse(response, kind, url) {
   if (!response.ok) return false;
   const contentType = (response.headers.get('content-type') || '').toLowerCase();
   if (kind === 'image') return contentType.startsWith('image/');
-  return contentType.startsWith('video/') || isGoogleDriveUrl(url);
+  return contentType.startsWith('video/') || isGoogleDriveUrl(url) || isYouTubeUrl(url);
 }
 
 async function requestAsset(url, method, fetchImpl, timeoutMs) {

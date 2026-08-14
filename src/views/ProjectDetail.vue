@@ -132,17 +132,27 @@ function getYouTubeEmbedUrl(url) {
           </div>
         </div>
 
-        <!-- Additional Gallery Images -->
+        <!-- Additional Gallery Items -->
         <div
           v-for="(img, idx) in project.media.gallery"
           :key="idx"
           class="flex flex-col gap-2"
         >
           <span style="font-family: var(--font-mono); font-size: 10px; color: var(--muted-foreground); letter-spacing: 0.08em; text-transform: uppercase;">
-            🖼️ Feature Screen {{ idx + 1 }}
+            {{ getYouTubeEmbedUrl(img) ? '▶ Feature Video' : '🖼️ Feature Screen' }} {{ idx + 1 }}
           </span>
           <div class="rounded-md overflow-hidden relative group cursor-pointer" style="border: 1px solid var(--border); background: var(--card); aspect-ratio: 16/9;">
+            <!-- ponytail: reuse existing getYouTubeEmbedUrl helper for gallery items -->
+            <iframe
+              v-if="getYouTubeEmbedUrl(img)"
+              :src="getYouTubeEmbedUrl(img)"
+              title="YouTube video player"
+              class="w-full h-full border-0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            />
             <img
+              v-else
               :src="img"
               :alt="`${project.title} screenshot ${idx + 1}`"
               class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"

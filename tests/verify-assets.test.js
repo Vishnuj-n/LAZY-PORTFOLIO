@@ -49,6 +49,13 @@ test('accepts successful Drive video responses without a video content type', as
   assert.equal(result.url, 'https://drive.google.com/uc?export=download&id=demo-id');
 });
 
+test('accepts successful YouTube video responses despite text/html content type', async () => {
+  const result = await verifyAsset('https://youtu.be/7o1wHmiL1B4', 'video', {
+    fetchImpl: async () => assetResponse('text/html; charset=utf-8'),
+  });
+  assert.equal(result.valid, true);
+});
+
 test('removes invalid optional media and empty media objects without dropping projects', async () => {
   const projects = [
     { repoName: 'one', media: { thumbnail: 'https://assets.test/nope', videoDemo: 'https://assets.test/demo' } },
