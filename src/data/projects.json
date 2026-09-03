@@ -26,24 +26,24 @@
     ],
     "repoName": "studyloop",
     "repositoryUrl": "https://github.com/Vishnuj-n/studyloop",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "license": null,
     "languages": {
-      "Go": 861276,
-      "Vue": 429488,
-      "JavaScript": 75665,
-      "CSS": 27604,
-      "Python": 22567,
-      "PLpgSQL": 17552,
-      "NSIS": 12428,
-      "PowerShell": 11663,
-      "Shell": 5900,
-      "HTML": 1346
+      "Go": 1114395,
+      "Vue": 608102,
+      "Python": 173772,
+      "JavaScript": 140635,
+      "CSS": 24574,
+      "PLpgSQL": 15127,
+      "NSIS": 12686,
+      "PowerShell": 11897,
+      "Shell": 6007,
+      "HTML": 1385
     },
     "createdAt": "2026-04-11T14:22:03Z",
-    "updatedAt": "2026-08-05T12:58:37Z",
-    "pushedAt": "2026-08-09T16:52:53Z"
+    "updatedAt": "2026-08-31T10:48:18Z",
+    "pushedAt": "2026-08-31T10:44:28Z"
   },
   {
     "title": "Voice Agent Platform",
@@ -75,9 +75,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T14:51:55.846Z",
-    "updatedAt": "2026-08-13T14:51:55.848Z",
-    "pushedAt": "2026-08-13T14:51:55.848Z"
+    "createdAt": "2026-09-03T13:30:47.991Z",
+    "updatedAt": "2026-09-03T13:30:47.993Z",
+    "pushedAt": "2026-09-03T13:30:47.993Z"
   },
   {
     "title": "Zero-Maintenance Portfolio System",
@@ -103,7 +103,8 @@
       "gallery": [
         "https://raw.githubusercontent.com/vishnuj-n/the-lazy-portfolio/main/assets/dev.png",
         "https://raw.githubusercontent.com/vishnuj-n/the-lazy-portfolio/main/assets/issue.png",
-        "https://raw.githubusercontent.com/vishnuj-n/the-lazy-portfolio/main/assets/wokflow.png"
+        "https://raw.githubusercontent.com/vishnuj-n/the-lazy-portfolio/main/assets/wokflow.png",
+        "https://youtu.be/7o1wHmiL1B4"
       ]
     },
     "repoName": "the-lazy-portfolio",
@@ -112,14 +113,14 @@
     "forks": 0,
     "license": null,
     "languages": {
-      "Vue": 74482,
-      "JavaScript": 70510,
+      "Vue": 75002,
+      "JavaScript": 71629,
       "CSS": 15170,
       "HTML": 1025
     },
     "createdAt": "2026-08-02T17:37:31Z",
-    "updatedAt": "2026-08-13T09:13:29Z",
-    "pushedAt": "2026-08-13T09:12:25Z"
+    "updatedAt": "2026-08-14T07:10:42Z",
+    "pushedAt": "2026-08-14T07:10:34Z"
   },
   {
     "title": "Forge CLI",
@@ -150,9 +151,9 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T14:51:55.848Z",
-    "updatedAt": "2026-08-13T14:51:55.848Z",
-    "pushedAt": "2026-08-13T14:51:55.848Z"
+    "createdAt": "2026-09-03T13:30:47.993Z",
+    "updatedAt": "2026-09-03T13:30:47.993Z",
+    "pushedAt": "2026-09-03T13:30:47.993Z"
   },
   {
     "title": "Mind Palace",
@@ -215,8 +216,8 @@
     "forks": 0,
     "license": null,
     "languages": {},
-    "createdAt": "2026-08-13T14:51:55.848Z",
-    "updatedAt": "2026-08-13T14:51:55.848Z",
-    "pushedAt": "2026-08-13T14:51:55.848Z"
+    "createdAt": "2026-09-03T13:30:47.993Z",
+    "updatedAt": "2026-09-03T13:30:47.993Z",
+    "pushedAt": "2026-09-03T13:30:47.993Z"
   }
 ]
