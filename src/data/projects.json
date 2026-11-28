@@ -46,6 +46,46 @@
     "pushedAt": "2026-08-31T10:44:28Z"
   },
   {
+    "repoName": "git-show",
+    "title": "Git Show",
+    "summary": "Multi-agent GitHub repository assistant featuring specialized agent hierarchies, cryptographic confirmation gates, and AST repository outlines.",
+    "category": "Developer Tools & AI Systems",
+    "date": "2026-10",
+    "tier": 1,
+    "priority": 98,
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "OpenRouter",
+      "Three.js",
+      "React Flow",
+      "Docker"
+    ],
+    "highlights": [
+      "Engineered a 5-agent hierarchy (Orchestrator, Planner, Reader, Writer, Verifier) streaming NDJSON events with zero high-level agent frameworks.",
+      "Built single-use 1-hour cryptographic confirmation tokens for destructive Git actions paired with pre-flight AST diff generation.",
+      "Constructed commit-indexed branch tree caching and symbol outline extraction across multiple languages to minimize LLM token waste.",
+      "Integrated interactive React Flow dependency DAG visualization and a 3D Three.js commit graph interface."
+    ],
+    "links": {
+      "live": "https://git-show-seven.vercel.app"
+    },
+    "repositoryUrl": "https://github.com/Vishnuj-n/Git-Show",
+    "stars": 0,
+    "forks": 0,
+    "license": null,
+    "languages": {
+      "Python": 82000,
+      "TypeScript": 64000,
+      "JavaScript": 12000
+    },
+    "createdAt": "2026-10-01T10:00:00Z",
+    "updatedAt": "2026-10-30T18:00:00Z",
+    "pushedAt": "2026-10-30T18:00:00Z"
+  },
+  {
     "title": "Voice Agent Platform",
     "summary": "Modular voice agent system built with Python, FastAPI, PydanticAI, PostgreSQL, pgvector, and WebSockets for real-time speech pipelines and RAG workflows.",
     "category": "AI Applications & Backend Systems",
@@ -78,6 +118,43 @@
     "createdAt": "2026-09-03T13:30:47.991Z",
     "updatedAt": "2026-09-03T13:30:47.993Z",
     "pushedAt": "2026-09-03T13:30:47.993Z"
+  },
+  {
+    "repoName": "walletos",
+    "title": "WalletOS",
+    "summary": "Multi-tenant financial wallet platform with strict double-entry ledger accounting, pessimistic balance locking, and immutable audit logs.",
+    "category": "FinTech & Backend Systems",
+    "date": "2026-06",
+    "tier": 1,
+    "priority": 92,
+    "techStack": [
+      "TypeScript",
+      "Express",
+      "Next.js",
+      "Prisma",
+      "PostgreSQL",
+      "Supabase Auth",
+      "Nx",
+      "Jest"
+    ],
+    "highlights": [
+      "Engineered a multi-tenant API-first financial wallet platform enforcing strict double-entry bookkeeping across an Nx monorepo.",
+      "Implemented pessimistic locking (SELECT FOR UPDATE) and 30-day idempotency keys to ensure balance consistency with zero lost updates.",
+      "Constructed an immutable audit trail with database-level write revocation and append-only correction workflows for transaction reversals.",
+      "Built an HMAC-SHA256 signed webhook engine featuring exponential backoff retries and circuit breaker fault tolerance."
+    ],
+    "repositoryUrl": "https://github.com/Vishnuj-n/walletOS",
+    "stars": 0,
+    "forks": 0,
+    "license": null,
+    "languages": {
+      "TypeScript": 95000,
+      "JavaScript": 25000,
+      "CSS": 8000
+    },
+    "createdAt": "2026-05-15T08:00:00Z",
+    "updatedAt": "2026-06-28T16:00:00Z",
+    "pushedAt": "2026-06-28T16:00:00Z"
   },
   {
     "title": "Zero-Maintenance Portfolio System",
@@ -121,6 +198,35 @@
     "createdAt": "2026-08-02T17:37:31Z",
     "updatedAt": "2026-08-14T07:10:42Z",
     "pushedAt": "2026-08-14T07:10:34Z"
+  },
+  {
+    "repoName": "credit-risk-decision-intelligence",
+    "title": "PhonePe Credit Risk & Decision Intelligence",
+    "summary": "Quantitative credit risk modeling and decision intelligence engine for high-velocity UPI micro-lending built from mathematical first principles.",
+    "category": "FinTech & Quantitative ML",
+    "date": "2026-11",
+    "tier": 2,
+    "priority": 86,
+    "techStack": [
+      "Python",
+      "NumPy"
+    ],
+    "highlights": [
+      "Engineered analytical OLS via normal equations, batch gradient descent, and cross-entropy logistic regression from mathematical first principles in NumPy.",
+      "Designed an asymmetric financial loss matrix shifting classification cutoff (tau = 0.15) to reduce test portfolio delinquency losses by 48.7%.",
+      "Diagnosed econometric heteroskedasticity (3.75x residual spread) and executed variance-stabilizing log-log transformations.",
+      "Applied statistical power analysis and two-tailed Z-test hypothesis validation (z = 2.8930, p < 0.005) for sample sizing."
+    ],
+    "repositoryUrl": "https://github.com/Vishnuj-n/credit-risk-decision-intelligence",
+    "stars": 0,
+    "forks": 0,
+    "license": null,
+    "languages": {
+      "Python": 48000
+    },
+    "createdAt": "2026-11-01T09:00:00Z",
+    "updatedAt": "2026-11-20T12:00:00Z",
+    "pushedAt": "2026-11-20T12:00:00Z"
   },
   {
     "title": "Forge CLI",

@@ -1,5 +1,24 @@
 [
   {
+    "repoName": "git-show",
+    "title": "Git Show",
+    "summary": "Multi-agent GitHub repository assistant featuring specialized agent hierarchies, cryptographic confirmation gates, and AST repository outlines.",
+    "category": "Developer Tools & AI Systems",
+    "date": "2026-10",
+    "tier": 1,
+    "priority": 98,
+    "techStack": ["Python", "FastAPI", "React", "PostgreSQL", "OpenRouter", "Three.js", "React Flow", "Docker"],
+    "highlights": [
+      "Engineered a 5-agent hierarchy (Orchestrator, Planner, Reader, Writer, Verifier) streaming NDJSON events with zero high-level agent frameworks.",
+      "Built single-use 1-hour cryptographic confirmation tokens for destructive Git actions paired with pre-flight AST diff generation.",
+      "Constructed commit-indexed branch tree caching and symbol outline extraction across multiple languages to minimize LLM token waste.",
+      "Integrated interactive React Flow dependency DAG visualization and a 3D Three.js commit graph interface."
+    ],
+    "links": {
+      "live": "https://git-show-seven.vercel.app"
+    }
+  },
+  {
     "repoName": "voice-agent-platform",
     "title": "Voice Agent Platform",
     "summary": "Modular voice agent system built with Python, FastAPI, PydanticAI, PostgreSQL, pgvector, and WebSockets for real-time speech pipelines and RAG workflows.",
@@ -13,6 +32,38 @@
       "Implemented real-time Voice Activity Detection (VAD) using Int16 PCM energy RMS sliding-window thresholding and silence windowing.",
       "Spearheaded modular provider adapters for STT (Groq Whisper), LLM (Groq Llama 3.3 70B), TTS (Cartesia Sonic), and Embeddings (Jina AI).",
       "Integrated vector similarity search using Jina AI text embeddings and pgvector for domain-specific RAG retrieval."
+    ]
+  },
+  {
+    "repoName": "walletos",
+    "title": "WalletOS",
+    "summary": "Multi-tenant financial wallet platform with strict double-entry ledger accounting, pessimistic balance locking, and immutable audit logs.",
+    "category": "FinTech & Backend Systems",
+    "date": "2026-06",
+    "tier": 1,
+    "priority": 92,
+    "techStack": ["TypeScript", "Express", "Next.js", "Prisma", "PostgreSQL", "Supabase Auth", "Nx", "Jest"],
+    "highlights": [
+      "Engineered a multi-tenant API-first financial wallet platform enforcing strict double-entry bookkeeping across an Nx monorepo.",
+      "Implemented pessimistic locking (SELECT FOR UPDATE) and 30-day idempotency keys to ensure balance consistency with zero lost updates.",
+      "Constructed an immutable audit trail with database-level write revocation and append-only correction workflows for transaction reversals.",
+      "Built an HMAC-SHA256 signed webhook engine featuring exponential backoff retries and circuit breaker fault tolerance."
+    ]
+  },
+  {
+    "repoName": "credit-risk-decision-intelligence",
+    "title": "PhonePe Credit Risk & Decision Intelligence",
+    "summary": "Quantitative credit risk modeling and decision intelligence engine for high-velocity UPI micro-lending built from mathematical first principles.",
+    "category": "FinTech & Quantitative ML",
+    "date": "2026-11",
+    "tier": 2,
+    "priority": 86,
+    "techStack": ["Python", "NumPy"],
+    "highlights": [
+      "Engineered analytical OLS via normal equations, batch gradient descent, and cross-entropy logistic regression from mathematical first principles in NumPy.",
+      "Designed an asymmetric financial loss matrix shifting classification cutoff (tau = 0.15) to reduce test portfolio delinquency losses by 48.7%.",
+      "Diagnosed econometric heteroskedasticity (3.75x residual spread) and executed variance-stabilizing log-log transformations.",
+      "Applied statistical power analysis and two-tailed Z-test hypothesis validation (z = 2.8930, p < 0.005) for sample sizing."
     ]
   },
   {
