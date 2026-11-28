@@ -26,5 +26,11 @@
     "issuer": "Forage",
     "slug": "amazonwebservices",
     "color": "FF9900"
+  },
+  {
+    "title": "Docker Foundations Professional Certificate",
+    "issuer": "LinkedIn Learning",
+    "slug": "docker",
+    "color": "2496ED"
   }
 ]
