@@ -26,5 +26,10 @@
     "issuer": "Forage",
     "slug": "amazonwebservices",
     "color": "FF9900"
+  },
+  {
+    "title": "LinkedIn Learning Certificate",
+    "issuer": "LinkedIn Learning",
+    "slug": "linkedin-learning-certificate"
   }
 ]
